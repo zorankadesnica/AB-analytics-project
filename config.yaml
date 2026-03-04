@@ -1,0 +1,49 @@
+# Game Analytics Project Configuration
+
+simulation:
+  n_players: 10000
+  simulation_days: 30
+  random_seed: 42
+
+player_behavior:
+  # Session duration parameters (log-normal)
+  session_duration_mu: 3.5
+  session_duration_sigma: 0.8
+  
+  # Daily engagement probability (base)
+  base_engagement_rate: 0.4
+  
+  # Spending parameters
+  base_conversion_rate: 0.05
+  avg_transaction_value: 4.99
+  transaction_value_sigma: 2.0
+  
+  # Churn parameters
+  daily_churn_rate: 0.02
+  engagement_churn_multiplier: 0.5  # High engagement reduces churn
+
+ab_test:
+  control_group_ratio: 0.5
+  minimum_detectable_effect: 0.05
+  significance_level: 0.05
+  power: 0.8
+  
+  # Treatment effects to simulate
+  treatment_effect_engagement: 0.08
+  treatment_effect_spending: 0.12
+
+ml:
+  test_size: 0.2
+  cv_folds: 5
+  random_state: 42
+
+telemetry:
+  required_fields:
+    - player_id
+    - event_type
+    - timestamp
+  freshness_threshold_hours: 24
+
+dashboard:
+  refresh_interval_seconds: 30
+  date_range_days: 30
