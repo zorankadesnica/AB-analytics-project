@@ -156,8 +156,3 @@ Data engineering best practices:
 
 ---
 
-## 👤 Author
-
-[Your Name]  
-Portfolio: [your-site.com]  
-LinkedIn: [linkedin.com/in/yourprofile]
