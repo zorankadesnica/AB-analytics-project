@@ -125,24 +125,6 @@ Data engineering best practices:
 
 ---
 
-## 🎓 Talking Points for Interview
-
-1. **Why simulate instead of using real data?**
-   - Demonstrates understanding of data generation process
-   - Shows ability to model complex player behaviors
-   - Enables testing of edge cases and rare events
-
-2. **How did you validate your A/B test methodology?**
-   - Type I error rate via permutation null distribution
-   - Coverage of confidence intervals via simulation
-   - Power curves under various effect sizes
-
-3. **What would you add with more time?**
-   - DoubleML for heterogeneous treatment effects
-   - Real-time dashboard with streaming data
-   - MLOps pipeline with model versioning
-
----
 
 ## 📚 Technologies Used
 
